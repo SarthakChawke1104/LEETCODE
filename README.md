@@ -10,6 +10,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0503-next-greater-element-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0682-baseball-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/SarthakChawke1104/LEETCODE/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Hash Table
@@ -17,6 +18,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
 |  |
 | ------- |
@@ -132,4 +134,8 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/SarthakChawke1104/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
